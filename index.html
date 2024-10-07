@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Progress Card</title>
+        <script src="../jquery.js"></script>
+        <script src="../handleBars.js"></script>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="header">
+                <h1>Student Progress Card</h1>
+        </header>
+        <div class="progessCard">
+            <h3>Student Progress Cards</h3>
+            <h2 class="xyz">XYZ School</h2>
+            <img src="./images/SchoolLogo.jpg" alt="">
+            <div class="button">
+                <div>&nbsp;</div>
+                <input type="button" value="Load Progess Cards" id="Btn" onclick="loadDetails()">
+            </div>
+        </div>
+        <div class="addTemplate">
+        </div>
+        <div class="card" style="display: none;">
+            <ul class="details">
+                <li><h2 id="ttl">Progress Card</h2></li>
+                <li><img src="{{image}}" alt=""></li>
+                <li>Student Name : <span>{{name}}</span></li>
+                <li>Student Age : <span>{{age}}</span></li>
+                <li>Gender : <span>{{gender}}</span></li>
+                <li>Class : <span>{{class}}</span></li>
+                <li>Total Marks : <span>{{totalMarks}}</span></li>
+                <li>Average Marks : <span>{{avgMarks}}</span></li>
+                <li>Grade : <span>{{grade}}</span></li>
+            </ul>
+        </div>
+            <div class="rBtn">
+                <input type="button" id="rBtn" style="display: none;" onclick="refresh()">
+            </div>
+        </div>
+    </body>
+    <script src="index.js"></script>
+</html>
